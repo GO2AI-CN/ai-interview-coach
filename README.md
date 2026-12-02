@@ -62,6 +62,7 @@
 第六系列「Agent 记忆系统」（从零实现一套 Agent 记忆系统，配套代码在 `memory/`；[规划文档](docs/plan-memory-series.md)）：
 
 - [系列第 1 篇：为什么你的 Agent 总忘事？记忆系统入门第一课](docs/2026-11-26-agent-memory-1-intro.md)
+- [系列第 2 篇：Agent 短期记忆别只会滑动窗口：滚动摘要压缩实战](docs/2026-11-27-agent-memory-2-shortterm.md)
 
 ## 功能
 
