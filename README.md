@@ -64,6 +64,7 @@
 - [系列第 1 篇：为什么你的 Agent 总忘事？记忆系统入门第一课](docs/2026-11-26-agent-memory-1-intro.md)
 - [系列第 2 篇：Agent 短期记忆别只会滑动窗口：滚动摘要压缩实战](docs/2026-11-27-agent-memory-2-shortterm.md)
 - [系列第 3 篇：让大模型自己决定记什么：长期记忆写入与去重实战](docs/2026-12-07-agent-memory-3-extract.md)
+- [系列第 4 篇：记忆检索不只是向量搜索：时间衰减与重要性召回](docs/2026-12-07-agent-memory-4-retrieve.md)
 
 ## 功能
 
