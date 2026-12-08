@@ -66,6 +66,7 @@
 - [系列第 3 篇：让大模型自己决定记什么：长期记忆写入与去重实战](docs/2026-12-07-agent-memory-3-extract.md)
 - [系列第 4 篇：记忆检索不只是向量搜索：时间衰减与重要性召回](docs/2026-12-07-agent-memory-4-retrieve.md)
 - [系列第 5 篇：从对话流水到用户画像：Agent 画像记忆实战](docs/2026-12-08-agent-memory-5-profile.md)
+- [系列第 6 篇：Agent 记忆也要垃圾回收：遗忘、衰减与防膨胀](docs/2026-12-08-agent-memory-6-gc.md)
 
 ## 功能
 
